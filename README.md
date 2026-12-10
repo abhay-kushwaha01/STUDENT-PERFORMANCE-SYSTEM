@@ -12,7 +12,7 @@ A local web application for managing students, marks, attendance, and performanc
 
 ## Run on 
 
-Install Python 3.10 or newer. Open the project folder in VS Code, open its integrated PowerShell terminal, and start the launcher from the project root:
+Install Python 3.10 or newer. Open the project folder in VS Code, open its integrated PowerShell terminal, and start the launcher from the project root: 
 
 ```powershell
 .\run.bat
