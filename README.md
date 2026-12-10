@@ -16,7 +16,7 @@ Install Python 3.10 or newer. Open the project folder in VS Code, open its integ
 
 ```powershell
 .\run.bat
-```
+``` 
 
 If the terminal is not already at the project root, change to your own project folder first:
 
