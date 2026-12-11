@@ -7,7 +7,7 @@ A local web application for managing students, marks, attendance, and performanc
 - Backend: Python 3.10+, standard library HTTP server
 - Frontend: HTML5, CSS3, vanilla JavaScript
 - Storage: JSON files in `data/`
-- Server: `http://localhost:8080`
+- Server: `http://localhost:8080` 
 - External Python packages: none
 
 ## Run on 
